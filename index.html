@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>آرشیو پیام‌رسان‌ها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><div class="logo">م</div><div><h1>آرشیو پیام‌رسان‌ها</h1><p>مدیریت محلی پیام‌های خروجی شما</p></div></div>
+    <span class="privacy">پردازش در مرورگر شما</span>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>پیام‌هایت را یک‌جا جست‌وجو کن</h2>
+      <p>فایل خروجی رسمی واتساپ یا تلگرام خودت را وارد کن؛ پیام‌ها در همین مرورگر خوانده می‌شوند.</p>
+    </section>
+    <section class="panel import-panel">
+      <div class="panel-head"><div><h3>۱. وارد کردن آرشیو</h3><p>واتساپ: فایل TXT · تلگرام: فایل JSON خروجی Telegram Desktop</p></div></div>
+      <label class="file-button">انتخاب فایل‌ها<input id="files" type="file" accept=".txt,.json,text/plain,application/json" multiple></label>
+      <span id="file-status" class="muted">هنوز فایلی انتخاب نشده است.</span>
+      <p class="hint">این نسخه فایل ZIP و رسانه‌های داخل ZIP را مستقیماً باز نمی‌کند. ابتدا فایل TXT یا JSON خروجی را انتخاب کن.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><h3>۲. جست‌وجو و فیلتر</h3><p>فقط در پیام‌هایی جست‌وجو می‌شود که خودت وارد کرده‌ای.</p></div><button id="clear" class="secondary">پاک‌کردن فهرست</button></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="جست‌وجوی متن پیام، نام یا شماره…">
+        <input id="contact" type="text" placeholder="فیلتر مخاطب / شماره / شناسه / @username">
+        <select id="platform"><option value="">همه پیام‌رسان‌ها</option><option value="WhatsApp">واتساپ</option><option value="Telegram">تلگرام</option></select>
+        <select id="direction"><option value="">همه پیام‌ها</option><option value="sent">ارسالی</option><option value="received">دریافتی</option></select>
+      </div>
+      <div class="stats"><span id="total">۰ پیام</span><span id="shown">۰ نتیجه</span></div>
+      <div id="messages" class="messages"><div class="empty">برای شروع، فایل خروجی خودت را وارد کن.</div></div>
+    </section>
+    <footer>این ابزار به حساب واتساپ یا تلگرام وصل نمی‌شود و با واردکردن شماره یا شناسه، پیام خصوصی دیگران را دریافت نمی‌کند. فقط فایل‌هایی را پردازش می‌کند که مجاز به دریافت و مشاهده آن‌ها هستی.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
